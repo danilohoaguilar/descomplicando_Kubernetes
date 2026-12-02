@@ -1,0 +1,11 @@
+NAME                               READY   STATUS    RESTARTS   AGE
+nginx-deployment-bd85776d6-bbrvp   1/1     Running   0          8m41s
+nginx-deployment-bd85776d6-f8kwp   1/1     Running   0          8m37s
+nginx-deployment-bd85776d6-fxpsk   1/1     Running   0          8m41s
+nginx-deployment-bd85776d6-h77fv   1/1     Running   0          8m36s
+nginx-deployment-bd85776d6-mdrfc   1/1     Running   0          8m36s
+nginx-deployment-bd85776d6-nsrvg   1/1     Running   0          8m36s
+nginx-deployment-bd85776d6-phmfx   1/1     Running   0          8m35s
+nginx-deployment-bd85776d6-pqdsb   1/1     Running   0          8m37s
+nginx-deployment-bd85776d6-stbjw   1/1     Running   0          8m41s
+nginx-deployment-bd85776d6-vkr75   1/1     Running   0          8m36s
