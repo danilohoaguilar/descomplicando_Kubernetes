@@ -1,0 +1,38 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: memcached-deployment
+  name: memcached-deployment
+  namespace: hodans-lab
+spec:
+  replicas: 3 
+  selector:
+    matchLabels:
+      app: memcached-deployment
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 2
+  template:
+    metadata:
+      labels: 
+        app: memcached-deployment
+    spec:
+      containers:
+      - image: memcached:latest
+        name: memcached
+        resources:
+          limits:
+            cpu: "0.5"
+            memory: "256Mi"
+          requests:
+            cpu: "0.3"
+            memory: "64Mi"
+        startupProbe:
+          tcpSocket:
+            port: 11211
+          initialDelaySeconds: 10
+          timeoutSeconds: 5
+          failureThreshold: 3
